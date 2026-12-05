@@ -1,9 +1,29 @@
 {
-  "fetched_at": "2026-12-05T10:34:55.287746+00:00",
+  "fetched_at": "2026-12-05T19:13:26.204448+00:00",
   "year": 2026,
   "jql": "project = \"ITH\" AND component = \"Google\" AND created >= \"2026-01-01\" ORDER BY created DESC",
-  "total_fetched": 2755,
+  "total_fetched": 2756,
   "tickets": [
+    {
+      "key": "ITH-283683",
+      "url": "https://hellofresh.atlassian.net/browse/ITH-283683",
+      "summary": "Password and email",
+      "status": "Open Help Desk",
+      "status_category_key": "new",
+      "level": "L1",
+      "is_automated": false,
+      "assignee_name": "Unassigned",
+      "assignee_email": "",
+      "reporter_name": "Mariia Poklonska",
+      "created": "2026-12-05T16:51:14.377+0100",
+      "updated": "2026-12-05T16:51:25.130+0100",
+      "resolutiondate": null,
+      "priority": "Normal",
+      "issuetype": "Service Request",
+      "resolution": null,
+      "request_type": "GWS Support Request",
+      "request_type_id": "2989"
+    },
     {
       "key": "ITH-283644",
       "url": "https://hellofresh.atlassian.net/browse/ITH-283644",
