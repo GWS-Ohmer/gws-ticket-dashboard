@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:59:13.600651+00:00",
+  "fetched_at": "2026-12-05T01:44:37.980155+00:00",
   "year": 2026,
   "jql": "project = \"ITH\" AND component = \"Google\" AND created >= \"2026-01-01\" ORDER BY created DESC",
   "total_fetched": 2755,
