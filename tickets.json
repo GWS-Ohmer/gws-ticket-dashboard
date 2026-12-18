@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T22:45:52.864776+00:00",
+  "fetched_at": "2026-12-18T02:10:02.155092+00:00",
   "year": 2026,
   "jql": "project = \"ITH\" AND component = \"Google\" AND created >= \"2026-01-01\" ORDER BY created DESC",
   "total_fetched": 2853,
@@ -1436,7 +1436,7 @@
       "assignee_email": "",
       "reporter_name": "Paulina Rodriguez",
       "created": "2026-12-09T16:15:58.146+0100",
-      "updated": "2026-12-17T18:12:36.326+0100",
+      "updated": "2026-12-17T23:48:51.713+0100",
       "resolutiondate": null,
       "priority": "Normal",
       "issuetype": "Service Request",
