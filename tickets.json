@@ -1,9 +1,29 @@
 {
-  "fetched_at": "2026-12-19T13:08:35.831146+00:00",
+  "fetched_at": "2026-12-19T18:19:39.679727+00:00",
   "year": 2026,
   "jql": "project = \"ITH\" AND component = \"Google\" AND created >= \"2026-01-01\" ORDER BY created DESC",
-  "total_fetched": 2856,
+  "total_fetched": 2857,
   "tickets": [
+    {
+      "key": "ITH-285477",
+      "url": "https://hellofresh.atlassian.net/browse/ITH-285477",
+      "summary": "Transfer ownership of 3 Google Sheets from Archive Global to Alex Terezi",
+      "status": "Open Help Desk",
+      "status_category_key": "new",
+      "level": "L2",
+      "is_automated": false,
+      "assignee_name": "Unassigned",
+      "assignee_email": "",
+      "reporter_name": "Alex Terezi",
+      "created": "2026-12-19T18:56:15.344+0100",
+      "updated": "2026-12-19T18:57:30.174+0100",
+      "resolutiondate": null,
+      "priority": "Normal",
+      "issuetype": "Service Request",
+      "resolution": null,
+      "request_type": "GWS Support Request",
+      "request_type_id": "2989"
+    },
     {
       "key": "ITH-285462",
       "url": "https://hellofresh.atlassian.net/browse/ITH-285462",
