@@ -1,9 +1,29 @@
 {
-  "fetched_at": "2026-12-24T11:23:29.704021+00:00",
+  "fetched_at": "2026-12-24T18:40:41.961211+00:00",
   "year": 2026,
   "jql": "project = \"ITH\" AND component = \"Google\" AND created >= \"2026-01-01\" ORDER BY created DESC",
-  "total_fetched": 2871,
+  "total_fetched": 2872,
   "tickets": [
+    {
+      "key": "ITH-285863",
+      "url": "https://hellofresh.atlassian.net/browse/ITH-285863",
+      "summary": "[URGENT] Transfer ownership of UK/IE finance email inboxes to Chee-Yan Wong",
+      "status": "Open L2 GWS Support",
+      "status_category_key": "new",
+      "level": "L2",
+      "is_automated": false,
+      "assignee_name": "Unassigned",
+      "assignee_email": "",
+      "reporter_name": "Chee-yan Wong",
+      "created": "2026-12-24T12:40:14.793+0100",
+      "updated": "2026-12-24T13:13:35.974+0100",
+      "resolutiondate": null,
+      "priority": "High",
+      "issuetype": "Service Request",
+      "resolution": null,
+      "request_type": "General IT Request",
+      "request_type_id": "882"
+    },
     {
       "key": "ITH-285862",
       "url": "https://hellofresh.atlassian.net/browse/ITH-285862",
