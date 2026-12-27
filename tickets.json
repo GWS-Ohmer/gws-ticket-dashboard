@@ -1,9 +1,29 @@
 {
-  "fetched_at": "2026-12-27T08:42:47.927858+00:00",
+  "fetched_at": "2026-12-27T16:03:29.304928+00:00",
   "year": 2026,
   "jql": "project = \"ITH\" AND component = \"Google\" AND created >= \"2026-01-01\" ORDER BY created DESC",
-  "total_fetched": 2872,
+  "total_fetched": 2873,
   "tickets": [
+    {
+      "key": "ITH-285909",
+      "url": "https://hellofresh.atlassian.net/browse/ITH-285909",
+      "summary": "Ownership of specified Google Sheet - After Employee leaves company",
+      "status": "Open Help Desk",
+      "status_category_key": "new",
+      "level": "L2",
+      "is_automated": false,
+      "assignee_name": "Unassigned",
+      "assignee_email": "",
+      "reporter_name": "Joseph Le-Bel",
+      "created": "2026-12-27T10:18:28.644+0100",
+      "updated": "2026-12-27T10:19:49.345+0100",
+      "resolutiondate": null,
+      "priority": "Low",
+      "issuetype": "Service Request",
+      "resolution": null,
+      "request_type": "GWS Support Request",
+      "request_type_id": "2989"
+    },
     {
       "key": "ITH-285863",
       "url": "https://hellofresh.atlassian.net/browse/ITH-285863",
