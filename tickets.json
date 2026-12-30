@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T18:45:56.706361+00:00",
+  "fetched_at": "2026-12-30T00:28:15.171334+00:00",
   "year": 2026,
   "jql": "project = \"ITH\" AND component = \"Google\" AND created >= \"2026-01-01\" ORDER BY created DESC",
   "total_fetched": 2877,
@@ -3496,7 +3496,7 @@
       "assignee_email": "joemel.gallang@helloconnect.org",
       "reporter_name": "Guzelia Sayfullina",
       "created": "2026-11-26T11:14:28.468+0100",
-      "updated": "2026-12-25T07:31:49.118+0100",
+      "updated": "2026-12-29T22:33:52.987+0100",
       "resolutiondate": "2026-12-25T07:31:49.088+0100",
       "priority": "Normal",
       "issuetype": "Service Request",
